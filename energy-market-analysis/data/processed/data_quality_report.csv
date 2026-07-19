@@ -1,0 +1,13 @@
+table_name,issue_type,count,action
+prices,duplicate,75,kept first
+prices,missing,123,time interpolation
+prices,outlier,105,replaced by rolling median
+loads,duplicate,75,kept first
+loads,missing,119,time interpolation
+loads,outlier,105,replaced by rolling median
+forecasts,duplicate,75,kept first
+forecasts,missing,123,time interpolation
+forecasts,outlier,100,replaced by rolling median
+generation,duplicate,75,kept first
+generation,missing,125,time interpolation
+generation,outlier,100,replaced by rolling median
